@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>ReZero Launcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="stars"></div>
+
+  <header class="titlebar">
+    <div class="title-left">
+      <span class="logo-mark">&#10022;</span>
+      <span class="title-text">REZERO <em>LAUNCHER</em></span>
+    </div>
+    <div class="title-buttons">
+      <button id="btn-min" class="win-btn" title="Réduire">&#8211;</button>
+      <button id="btn-close" class="win-btn close" title="Fermer">&#10005;</button>
+    </div>
+  </header>
+
+  <main class="content">
+    <section class="hero">
+      <p class="tagline">Chaque mort est une leçon.</p>
+      <h1>RETOUR <span>PAR LA MORT</span></h1>
+      <p class="subtitle">Serveur RP &middot; Univers original &middot; <span id="mc-version">1.20.1</span> Fabric</p>
+    </section>
+
+    <section class="panel">
+      <label class="field">
+        <span class="label">Pseudo Minecraft</span>
+        <input id="pseudo" type="text" maxlength="16" placeholder="Ton pseudo" spellcheck="false" autocomplete="off" />
+      </label>
+
+      <label class="field">
+        <span class="label">Mémoire RAM : <b id="ram-value">4 Go</b></span>
+        <input id="ram" type="range" min="2" max="16" step="1" value="4" />
+        <div class="ram-scale"><span>2 Go</span><span>16 Go</span></div>
+      </label>
+
+      <div class="server-box">
+        <span class="dot"></span>
+        <span>Connexion auto : <b id="server-addr">...</b></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <div class="progress-wrap">
+      <div class="progress-text" id="status-text">Prêt.</div>
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+    </div>
+    <button id="btn-play" class="play">JOUER</button>
+    <div class="version" id="launcher-version"></div>
+  </footer>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
+
