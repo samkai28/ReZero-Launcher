@@ -1,0 +1,52 @@
+{
+  "name": "rezero-launcher",
+  "productName": "ReZero Launcher",
+  "version": "1.0.0",
+  "description": "Launcher Minecraft RP - univers original inspiré de Re:Zero",
+  "main": "main.js",
+  "author": "Samuel",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "update": "node publish-update.js",
+    "build": "electron-builder --win --publish never",
+    "release": "npm version patch --no-git-tag-version && electron-builder --win --publish always"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9",
+    "minecraft-launcher-core": "^3.18.2"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.rezero.launcher",
+    "productName": "ReZero Launcher",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "style.css",
+      "renderer.js",
+      "config.json",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "deleteAppDataOnUninstall": false
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "repo": "ReZero-Launcher",
+        "owner": "samkai28"
+      }
+    ]
+  }
+}
+
