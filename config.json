@@ -1,0 +1,22 @@
+{
+  "launcherName": "ReZero Launcher",
+  "gameFolderName": ".rezero-rp",
+  "minecraftVersion": "26.3",
+  "fabricLoaderVersion": "latest",
+  "javaVersion": 25,
+  "server": {
+    "host": "91.197.6.226",
+    "port": 29188
+  },
+  "github": {
+    "owner": "samkai28",
+    "repo": "ReZero-Launcher",
+    "branch": "main"
+  },
+  "ram": {
+    "min": 2,
+    "max": 16,
+    "default": 4
+  }
+}
+
