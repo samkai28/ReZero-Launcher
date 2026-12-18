@@ -1,7 +1,7 @@
 {
   "name": "rezero-launcher",
   "productName": "ReZero Launcher",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Launcher Minecraft RP - univers original inspiré de Re:Zero",
   "main": "main.js",
   "author": "Samuel",

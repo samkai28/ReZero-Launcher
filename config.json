@@ -5,8 +5,8 @@
   "fabricLoaderVersion": "latest",
   "javaVersion": 25,
   "server": {
-    "host": "91.197.6.226",
-    "port": 29188
+    "host": "rezero-rp.falix.gg",
+    "port": 25565
   },
   "github": {
     "owner": "samkai28",
