@@ -1,4 +1,15 @@
 {
-  "generatedAt": "2026-12-19T09:14:28.477Z",
-  "files": []
+  "generatedAt": "2026-12-19T09:21:27.215Z",
+  "files": [
+    {
+      "path": "mods/fabric-api-0.169.4+26.3.jar",
+      "sha256": "543fe0bcae4c7a43d49e711460523e3c4f6253a7c668a9f9b09288e90053d475",
+      "size": 1831392
+    },
+    {
+      "path": "mods/ReZeroMod.jar",
+      "sha256": "dcf904281dc5b82522332b200a033bc8ec5818bfc2387ca156cb8f570c63ec08",
+      "size": 25714436
+    }
+  ]
 }
