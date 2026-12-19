@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:16:47.763Z",
+  "generatedAt": "2026-12-19T14:25:15.942Z",
   "files": [
     {
       "path": "mods/fabric-api-0.169.4+26.3.jar",
@@ -8,8 +8,8 @@
     },
     {
       "path": "mods/ReZeroMod-1.0.0.jar",
-      "sha256": "fa2e2a74076feebb5d528324048cfb3a3dbb5dc071d5994485f373ebd22b0581",
-      "size": 26032222
+      "sha256": "750cbe29110e494aff8c900ec4a4a9f81d0978887762745af9a373812483ee3f",
+      "size": 26032091
     },
     {
       "path": "mods/voicechat-fabric-2.6.28+26.3.jar",
