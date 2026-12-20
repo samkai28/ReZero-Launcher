@@ -7,7 +7,7 @@ const { execSync } = require('child_process');
 
 const ROOT = __dirname;
 const SERVER_FILES = path.join(ROOT, 'server-files');
-const FOLDERS = ['mods', 'resourcepacks'];
+const FOLDERS = ['mods', 'resourcepacks', 'config/rezeromod/vosk-model-fr'];
 const MANIFEST = path.join(ROOT, 'manifest.json');
 
 function sha256(file) {

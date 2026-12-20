@@ -10,7 +10,7 @@ const config = require('./config.json');
 
 const GAME_ROOT = path.join(app.getPath('appData'), config.gameFolderName);
 const SETTINGS_FILE = path.join(app.getPath('userData'), 'settings.json');
-const SYNC_FOLDERS = ['mods', 'resourcepacks'];
+const SYNC_FOLDERS = ['mods', 'resourcepacks', 'config/rezeromod/vosk-model-fr'];
 
 let mainWindow = null;
 let isLaunching = false;
