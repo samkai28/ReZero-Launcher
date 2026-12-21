@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:45:13.817Z",
+  "generatedAt": "2026-12-21T12:26:39.938Z",
   "files": [
     {
       "path": "config/rezeromod/vosk-model-fr/am/final.mdl",
@@ -78,8 +78,8 @@
     },
     {
       "path": "mods/ReZeroMod-1.0.0.jar",
-      "sha256": "6f156458225db644f3f2d8a918cd405133d813f84219c0f103a21b38ca00c2d0",
-      "size": 26128777
+      "sha256": "d3a1dfc6995adcaf96428763d118397c72736872dd782b37362bd63ac6f09306",
+      "size": 26369678
     },
     {
       "path": "mods/voicechat-fabric-2.6.28+26.3.jar",
